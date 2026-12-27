@@ -6,15 +6,6 @@
 
 Full-stack developer and graphic designer in Banjarbaru, South Kalimantan, Indonesia. Through [Thir13teen Studio](https://www.thir13teenstudio.my.id) I make websites, dashboards and internal systems, and the design that goes with them.
 
-## What I work on
-
-- Websites, online stores and CMS-driven sites
-- Web apps and dashboards, including inventory and finance systems
-- Digital scoring for Pencak Silat tournaments
-- An ERP system for a housing developer in Kalimantan
-- Brand identity, graphics, UI and merchandise production
-- Agent plugins, semantic search and MCP integrations
-
 ## Tech stack
 
 **Languages**<br>
@@ -44,9 +35,3 @@ Full-stack developer and graphic designer in Banjarbaru, South Kalimantan, Indon
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat&logo=drizzle&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-## Where I work
-
-- Amaryllis Borneo Living: developer and housing marketing. I'm building the company's ERP system.
-- Thir13teen Studio: design and merchandise production vendor.
-- Nexacore Management: front-end developer on the digital scoring system for Pencak Silat. The company is also a vendor and event organizer.
