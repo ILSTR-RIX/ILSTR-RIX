@@ -15,7 +15,7 @@ I build web products end to end, from the interface and brand around them to the
 - **Websites & stores**: marketing sites, catalogs, pre-order flows, CMS-driven content
 - **Design & merchandise**: brand identity, graphics and UI, plus production of branded merchandise
 - **Event systems**: digital scoring for Pencak Silat tournaments and event organizing
-- **Real estate**: development and marketing of housing projects in Kalimantan
+- **Real estate & ERP**: development and marketing of housing projects in Kalimantan, with an ERP system to run operations
 - **AI tooling**: agent plugins, semantic search and MCP integrations
 
 ## Tech stack
@@ -30,9 +30,9 @@ I build web products end to end, from the interface and brand around them to the
 
 ## Currently working at
 
-- 🏡 **Amaryllis Borneo Living**: Developer & Housing Marketing
+- 🏡 **Amaryllis Borneo Living**: Developer & Housing Marketing, currently building the company's ERP system
 - 🎨 **Thir13teen Studio**: Design & Merchandise Production Vendor
-- 🥋 **Nexacore Management**: Vendor & Developer of Digital Scoring Systems for Pencak Silat, and Event Organizer
+- 🥋 **Nexacore Management**: Front End Developer of the Digital Scoring System for Pencak Silat, plus vendor and event organizer
 
 ## Let's connect
 
