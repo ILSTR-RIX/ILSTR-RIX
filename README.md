@@ -56,6 +56,7 @@ I build web products end to end, from the interface and brand around them to the
 
 ## Let's connect
 
+- 📧 Email: [ahmadthoriqramadhani@gmail.com](mailto:ahmadthoriqramadhani@gmail.com)
 - 🌐 Website: [thir13teenstudio.my.id](https://www.thir13teenstudio.my.id)
 
-Open to freelance projects and collaboration. Reach out through my website if you have something in mind.
+Open to freelance projects and collaboration. Email me if you have something in mind.
