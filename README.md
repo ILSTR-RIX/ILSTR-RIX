@@ -35,3 +35,13 @@ Full-stack developer and graphic designer in Banjarbaru, South Kalimantan, Indon
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat&logo=drizzle&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+## Tools
+
+**Design and 3D**<br>
+<img src="https://skillicons.dev/icons?i=ps,ai,figma,sketchup" alt="Photoshop, Illustrator, Figma, SketchUp">
+
+**Development**<br>
+<img src="https://skillicons.dev/icons?i=vscode,git,github,obsidian" alt="VS Code, Git, GitHub, Obsidian"><br>
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
+![OBS Studio](https://img.shields.io/badge/OBS_Studio-302E31?style=flat&logo=obsstudio&logoColor=white)
