@@ -26,21 +26,11 @@ I build web products end to end, from the interface and brand around them to the
 ![Payload CMS](https://img.shields.io/badge/Payload_CMS-000000?style=flat&logo=payloadcms&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat&logo=obsidian&logoColor=white)
 
-## Featured project
+## Currently working at
 
-### [Herald Styx UI](https://github.com/ILSTR-RIX/herald-styx-ui)
-A Hermes Desktop plugin that adds model and service logos plus a live agent panel: steps, plan, sources, sub-agents and approvals, all visible while the agent works.
-Single-file install, MIT licensed.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ILSTR-RIX/herald-styx-ui/main/preview/agent-panel.png" alt="Herald Styx UI agent panel" width="320">
-</p>
-
-## Currently
-
-- 🏢 Working at **Nexacore Event Management**
-- 🎨 Running **Thir13teen Studio**: web development and design for local businesses
-- 🧠 Building tools that connect personal knowledge bases (Obsidian) to AI agents
+- 🏡 **Amaryllis Borneo Living**: Developer & Housing Marketing
+- 🎨 **Thir13teen Studio**: Design & Merchandise Production Vendor
+- 🥋 **Nexacore Management**: Vendor & Developer of Digital Scoring Systems for Pencak Silat, and Event Organizer
 
 ## Let's connect
 
