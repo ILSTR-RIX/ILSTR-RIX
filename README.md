@@ -2,21 +2,18 @@
   <img src="assets/banner.jpg" alt="Being Creative. Think Different, Stay Original." width="100%">
 </p>
 
-# Hi, I'm Thoriq 👋
+# Thoriq Ramadhani
 
-**Full-Stack Developer & Graphic Designer** from Banjarbaru, South Kalimantan, Indonesia.
-I build web products end to end, from the interface and brand around them to the backend behind them, under **[Thir13teen Studio](https://www.thir13teenstudio.my.id)**.
+Full-stack developer and graphic designer in Banjarbaru, South Kalimantan, Indonesia. Through [Thir13teen Studio](https://www.thir13teenstudio.my.id) I make websites, dashboards and internal systems, and the design that goes with them.
 
----
+## What I work on
 
-## What I do
-
-- **Web apps & dashboards**: operational tools, inventory and finance systems, internal dashboards
-- **Websites & stores**: marketing sites, catalogs, pre-order flows, CMS-driven content
-- **Design & merchandise**: brand identity, graphics and UI, plus production of branded merchandise
-- **Event systems**: digital scoring for Pencak Silat tournaments and event organizing
-- **Real estate & ERP**: development and marketing of housing projects in Kalimantan, with an ERP system to run operations
-- **AI tooling**: agent plugins, semantic search and MCP integrations
+- Websites, online stores and CMS-driven sites
+- Web apps and dashboards, including inventory and finance systems
+- Digital scoring for Pencak Silat tournaments
+- An ERP system for a housing developer in Kalimantan
+- Brand identity, graphics, UI and merchandise production
+- Agent plugins, semantic search and MCP integrations
 
 ## Tech stack
 
@@ -39,7 +36,7 @@ I build web products end to end, from the interface and brand around them to the
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
 
-**Backend & Data**<br>
+**Backend and data**<br>
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat&logo=cloudflare&logoColor=white)
 ![Payload CMS](https://img.shields.io/badge/Payload_CMS-000000?style=flat&logo=payloadcms&logoColor=white)
@@ -48,15 +45,8 @@ I build web products end to end, from the interface and brand around them to the
 ![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat&logo=drizzle&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-## Currently working at
+## Where I work
 
-- 🏡 **Amaryllis Borneo Living**: Developer & Housing Marketing, currently building the company's ERP system
-- 🎨 **Thir13teen Studio**: Design & Merchandise Production Vendor
-- 🥋 **Nexacore Management**: Front End Developer of the Digital Scoring System for Pencak Silat, plus vendor and event organizer
-
-## Let's connect
-
-- 📧 Email: [ahmadthoriqramadhani@gmail.com](mailto:ahmadthoriqramadhani@gmail.com)
-- 🌐 Website: [thir13teenstudio.my.id](https://www.thir13teenstudio.my.id)
-
-Open to freelance projects and collaboration. Email me if you have something in mind.
+- Amaryllis Borneo Living: developer and housing marketing. I'm building the company's ERP system.
+- Thir13teen Studio: design and merchandise production vendor.
+- Nexacore Management: front-end developer on the digital scoring system for Pencak Silat. The company is also a vendor and event organizer.
