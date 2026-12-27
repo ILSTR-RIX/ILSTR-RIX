@@ -13,7 +13,9 @@ I build web products end to end, from the interface and brand around them to the
 
 - **Web apps & dashboards**: operational tools, inventory and finance systems, internal dashboards
 - **Websites & stores**: marketing sites, catalogs, pre-order flows, CMS-driven content
-- **Design**: brand identity, graphics and UI that match the product
+- **Design & merchandise**: brand identity, graphics and UI, plus production of branded merchandise
+- **Event systems**: digital scoring for Pencak Silat tournaments and event organizing
+- **Real estate**: development and marketing of housing projects in Kalimantan
 - **AI tooling**: agent plugins, semantic search and MCP integrations
 
 ## Tech stack
